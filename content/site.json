@@ -1,0 +1,190 @@
+{
+  "_help": "Website text lives here. Photos live in the photos/ folder (one folder per category). Change text, commit, and the site rebuilds itself in about a minute.",
+  "live": false,
+  "url": "https://www.krjfabricating.ca",
+  "business": {
+    "name": "KRJ Custom Fabricating Ltd.",
+    "tagline": "Metal Fabrication • CNC Plasma • Welding",
+    "phone": "(306) 634-9955",
+    "phoneTel": "+13066349955",
+    "email": "daniel@krjfabricating.ca",
+    "street": "122 Mehler Drive",
+    "city": "Estevan",
+    "region": "SK",
+    "country": "CA",
+    "hours": "Monday to Friday, 8 to 5",
+    "hoursSchema": ["Mo-Fr 08:00-17:00"],
+    "area": "Estevan and Southeast Saskatchewan",
+    "facebook": "https://www.facebook.com/KRJCustomFab/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+122+Mehler+Drive+Estevan+SK"
+  },
+  "home": {
+    "title": "KRJ Custom Fabricating Ltd. | Metal Fabrication in Estevan, SK",
+    "description": "Custom metal fabrication, welding and CNC plasma cutting in Estevan, Saskatchewan: truck toolboxes, slip tanks, stairs and handrails, firepits, benches, signs and privacy panels.",
+    "headline": "Custom metal fabrication in Estevan, SK",
+    "intro": "We design, cut, bend and weld custom work made to order: toolboxes, slip tanks, stairs, firepits, benches, signs and much more. Built locally for Southeast Saskatchewan.",
+    "about": "KRJ has been building in Estevan since 1996. With CNC plasma, press brake, shear and TIG/MIG welding under one roof, we take your job from sketch to install without the runaround."
+  },
+  "pages": {
+    "industrial": {
+      "title": "Industrial Products | Toolboxes, Slip Tanks, Stairs | KRJ Estevan",
+      "heading": "Industrial Products",
+      "description": "Custom truck toolboxes, slip tanks, stairs, handrails and repairs, built to spec in Estevan, Saskatchewan.",
+      "intro": "Built to spec, sized to fit, and finished in paint or raw."
+    },
+    "decorative": {
+      "title": "Decorative Products | Firepits, Benches, Signs | KRJ Estevan",
+      "heading": "Decorative Products",
+      "description": "Custom firepits, memorial benches, metal signs and privacy panels, CNC plasma cut in Estevan, Saskatchewan.",
+      "intro": "Custom-designed firepits, benches, signs, privacy panels and metal art, made to order and built to last."
+    },
+    "gallery": {
+      "title": "Gallery | Recent Jobs | KRJ Custom Fabricating, Estevan",
+      "heading": "Gallery",
+      "description": "Photos of recent KRJ jobs: toolboxes, slip tanks, firepits, benches, signs, stairs, privacy panels and custom builds.",
+      "intro": "Recent jobs from the shop. Tap a photo to see it bigger."
+    },
+    "contact": {
+      "title": "Get a Quote | KRJ Custom Fabricating, Estevan SK",
+      "heading": "Get a quote",
+      "description": "Request a quote from KRJ Custom Fabricating in Estevan, SK. Send photos, a sketch or a DXF with your measurements.",
+      "intro": "Tell us about your project. Photos, a sketch or a DXF with rough measurements is all we need to get started."
+    }
+  },
+  "categories": [
+    {
+      "id": "toolboxes",
+      "page": "industrial",
+      "name": "Toolboxes",
+      "short": "Aluminum or steel • TIG/MIG welded • Weather-sealed",
+      "intro": "Aluminum, steel, or even stainless. Custom sizes, TIG/MIG welded, weather-sealed, with gas struts and hardware options.",
+      "features": ["Custom dimensions & compartments", "TIG/MIG welded seams", "Weatherstripping & drip edges", "Gas struts & hardware", "Latches, locks, handles", "Paint or raw"],
+      "table": {
+        "head": ["Model", "Material", "Approx. size", "Options"],
+        "rows": [
+          ["Chest toolbox", "0.080\" aluminum (or spec)", "58\" × 18\" × 18\"", "Trays, struts, latch"],
+          ["Crossmount toolbox", "0.080\" aluminum (or spec)", "70\" × 20\" × 18\"", "Dual lids, weather seal"],
+          ["Underbody", "Aluminum / steel", "By truck", "Hinge, aluminum door"]
+        ]
+      }
+    },
+    {
+      "id": "slip-tanks",
+      "page": "industrial",
+      "name": "Slip Tanks",
+      "short": "Baffled • Vented • Pump optional",
+      "intro": "Aluminum or steel, baffled, pump or gravity fed. Built to size for truck beds and service bodies. We also build 35 and 50 gallon slip tank & toolbox combo boxes.",
+      "features": ["Baffles & vents", "Pump mounts & locking caps", "Tie-downs & skid options", "Fuel-safe fittings", "Combo toolbox options", "Paint or raw"],
+      "table": {
+        "head": ["Model", "Material", "Capacity", "Options"],
+        "rows": [
+          ["Low-profile", "Aluminum / steel", "100–150 L", "Pump mount, tie-downs"],
+          ["Mid-deck", "Aluminum / steel", "200–300 L", "Repad, vent, gauge"],
+          ["Custom", "Aluminum / steel", "By spec", "Fittings as requested"]
+        ]
+      }
+    },
+    {
+      "id": "stairs",
+      "page": "industrial",
+      "name": "Stairs & Handrails",
+      "short": "Checker tread • Guardrail • Painted",
+      "intro": "Shop and site stairs, platforms and guardrails built to spec. We measure, design, fabricate and install.",
+      "features": ["Checker tread, grating or plate", "Guardrail / handrail to code", "Kick plates & toe boards", "Landings, platforms, catwalks", "Site measure & install", "Paint or raw"],
+      "table": {
+        "head": ["Type", "Includes"],
+        "rows": [
+          ["Shop stairs", "Treads, stringers, handrail"],
+          ["Exterior stairs", "Checker tread, kick plates, rail"],
+          ["Platform / catwalk", "Decking, posts, guardrail"]
+        ]
+      }
+    },
+    {
+      "id": "repairs",
+      "page": "industrial",
+      "name": "Repairs & Mods",
+      "short": "Repairs • Brackets • Modifications",
+      "intro": "Bring the part or send photos and we'll repair, reinforce or adapt it.",
+      "features": ["Structural repairs", "Part modifications", "Brackets, gussets, mounts", "Weld repairs in the shop"]
+    },
+    {
+      "id": "firepits",
+      "page": "decorative",
+      "name": "Firepits",
+      "short": "10 ga steel • Custom art • Flat-pack or welded",
+      "intro": "10 ga steel with your design cut into the sides. Raw steel finish, flat-pack or fully welded.",
+      "features": ["Custom patterns (monograms, wildlife, lake themes)", "Flat-pack for storage or fully welded", "Grill lid option (square or round)", "Lift handles and poker"],
+      "table": {
+        "head": ["Model", "Material", "Size", "Options"],
+        "rows": [
+          ["Square 24\"", "10 ga steel", "24\" × 24\" × 16\"", "Art side panels, grill lid"],
+          ["Round 26\"", "10 ga steel", "Ø26\" × 16\"", "Lift handles, bottom & legs"],
+          ["Custom", "Steel / stainless", "By request", "Custom art"]
+        ]
+      }
+    },
+    {
+      "id": "benches",
+      "page": "decorative",
+      "name": "Benches",
+      "short": "Park & memorial benches • Paint or raw",
+      "intro": "Park-style and memorial benches with your name, logo or message cut in.",
+      "features": ["Painted or raw", "Slatted or sheet designs", "Memorial options", "Anchoring options"],
+      "table": {
+        "head": ["Model", "Material", "Length", "Options"],
+        "rows": [
+          ["Standard 48\"", "Steel / aluminum", "48\"", "Arm rests"],
+          ["Standard 60\"", "Steel / aluminum", "60\"", "Arm rests"],
+          ["Custom", "Steel / aluminum / wood slats", "By request", "Custom art"]
+        ]
+      }
+    },
+    {
+      "id": "signs",
+      "page": "decorative",
+      "name": "Signs",
+      "short": "CNC plasma cut • Steel or aluminum",
+      "intro": "Address signs, business logos, acreage and farm signs, with backlit options on standoffs.",
+      "features": ["CNC-cut lettering and art", "Multi-layer designs", "Paint or raw", "LED-ready with standoffs"],
+      "table": {
+        "head": ["Model", "Material", "Size", "Options"],
+        "rows": [
+          ["Small", "Steel / aluminum", "24\"", "Mounting holes"],
+          ["Acreage", "Steel / aluminum", "48\"", "Standoffs"],
+          ["Large", "Steel / aluminum / stainless", "Up to 96\"", "LED-ready"]
+        ]
+      }
+    },
+    {
+      "id": "privacy-panels",
+      "page": "decorative",
+      "name": "Privacy Panels",
+      "short": "Decorative screens • Paint or raw",
+      "intro": "Decorative screens for decks, yards and storefronts in painted steel or aluminum.",
+      "features": ["Custom patterns and sizes", "Posts, standoffs and frames", "Paint colours", "Mounting hardware options"],
+      "table": {
+        "head": ["Model", "Material", "Size", "Options"],
+        "rows": [
+          ["Deck screen", "Steel / aluminum", "24\" × 96\"", "Standoffs / posts"],
+          ["Custom", "Steel / aluminum / stainless", "By request", "Mounting as requested"]
+        ]
+      }
+    },
+    {
+      "id": "custom",
+      "page": "gallery",
+      "name": "Custom & One-Off",
+      "short": "Trailers, decks, racks and anything else",
+      "intro": "One-off jobs and specialty pieces."
+    }
+  ],
+  "faq": [
+    ["Lead times", "Lead times vary by season and material. Ask for the current timeline when you request a quote."],
+    ["Materials & finishes", "Steel, aluminum and stainless. Painted or raw."],
+    ["Measurements & art files", "Bring rough measurements, a sketch, a photo or a DXF. We confirm fit and design before cutting."],
+    ["Install & delivery", "Local delivery and install are available. Ask for a site visit if needed."],
+    ["Paint & care", "Painted finishes last longer outdoors. Raw steel will patina over time."],
+    ["Payment", "A deposit may be required on custom work, with the balance on pickup or delivery."]
+  ]
+}

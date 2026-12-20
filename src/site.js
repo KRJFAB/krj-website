@@ -79,23 +79,40 @@
   });
 
   // ----- gallery filters (gallery.html#toolboxes) -----
-  var filters = $('#filters');
+  // Two rows: "What" (product, data-filter) and "Who it's for" (data-for). Both apply together.
+  var filters = $('#filters'), forFilters = $('#forFilters');
   if (filters) {
-    var apply = function (cat) {
-      var known = $$('.chip', filters).some(function (c) { return c.getAttribute('data-filter') === cat; });
-      if (!known) cat = 'all';
+    var cat = 'all', who = 'all';
+    var draw = function () {
       $$('.chip', filters).forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-filter') === cat); });
-      $$('#grid .tile').forEach(function (t) { t.hidden = cat !== 'all' && t.getAttribute('data-cat') !== cat; });
+      if (forFilters) $$('.chip', forFilters).forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-for') === who); });
+      $$('#grid .tile').forEach(function (t) {
+        var okCat = cat === 'all' || t.getAttribute('data-cat') === cat;
+        var okWho = who === 'all' || (' ' + t.getAttribute('data-for') + ' ').indexOf(' ' + who + ' ') >= 0;
+        t.hidden = !(okCat && okWho);
+      });
+    };
+    var fromHash = function () {
+      var h = location.hash.slice(1);
+      var known = $$('.chip', filters).some(function (c) { return c.getAttribute('data-filter') === h; });
+      cat = known ? h : 'all';
+      draw();
     };
     filters.addEventListener('click', function (e) {
       var c = e.target.closest('.chip');
       if (!c) return;
-      var cat = c.getAttribute('data-filter');
+      cat = c.getAttribute('data-filter');
       history.replaceState(null, '', cat === 'all' ? location.pathname : '#' + cat);
-      apply(cat);
+      draw();
     });
-    window.addEventListener('hashchange', function () { apply(location.hash.slice(1)); });
-    apply(location.hash.slice(1) || 'all');
+    if (forFilters) forFilters.addEventListener('click', function (e) {
+      var c = e.target.closest('.chip');
+      if (!c) return;
+      who = c.getAttribute('data-for');
+      draw();
+    });
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
   }
 
   // ----- quote form -----

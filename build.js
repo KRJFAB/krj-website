@@ -13,6 +13,8 @@ const OUT = path.join(ROOT, 'dist');
 const PHOTOS = path.join(ROOT, 'photos');
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'site.json'), 'utf8'));
 const B = site.business;
+const TAGS = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'tags.json'), 'utf8'));
+const tagsFor = (p) => TAGS.photos[`${p.folder}/${p.name}`] || TAGS.folders[p.folder] || [];
 const IMG_RE = /\.(jpe?g|png|webp)$/i;
 const SIZES = [640, 1600];
 
@@ -131,7 +133,7 @@ ${body}
   <div class="wrap foot-in">
     <div>
       <strong>${esc(B.name)}</strong>
-      <p>${esc(B.street)}, ${esc(B.city)}, ${esc(B.region)}<br>Serving ${esc(B.area)}<br>Open ${esc(B.hours)}</p>
+      <p>${esc(B.street)}, ${esc(B.city)}, ${esc(B.region)}<br>Serving ${esc(B.area)}<br>Open ${esc(B.hours)}<br>${esc(B.payment)}</p>
     </div>
     <div>
       <strong>Contact</strong>
@@ -164,7 +166,7 @@ function catCard(c, photo) {
 
 function photoTile(p, i) {
   const c = catById[p.folder];
-  return `<a class="tile" href="${p.src[1600]}" data-cat="${p.folder}" data-i="${i}" data-caption="${esc(c ? c.name : '')}">${img(p, { sizes: '(max-width: 700px) 50vw, 25vw' })}</a>`;
+  return `<a class="tile" href="${p.src[1600]}" data-cat="${p.folder}" data-for="${tagsFor(p).join(' ')}" data-i="${i}" data-caption="${esc(c ? c.name : '')}">${img(p, { sizes: '(max-width: 700px) 50vw, 25vw' })}</a>`;
 }
 
 // ---------- pages ----------
@@ -200,7 +202,7 @@ function homePage(photos, homePhotos, latest) {
 
 <section class="band band-dark">
   <div class="wrap">
-    <div class="row-head"><h2>Recent jobs</h2><a href="gallery.html">See all photos →</a></div>
+    <div class="row-head"><h2>Recent jobs</h2><span><a href="gallery.html">See all photos →</a> &nbsp;·&nbsp; <a href="${esc(B.facebook)}" target="_blank" rel="noopener">More on Facebook →</a></span></div>
     <div class="tiles" data-lightbox>${recent}</div>
   </div>
 </section>
@@ -223,7 +225,8 @@ ${capsBand()}
     <div>
       <h2>Find the shop</h2>
       <p class="lead">${esc(B.street)}, ${esc(B.city)}, ${esc(B.region)}<br>Open ${esc(B.hours)}</p>
-      <div class="actions"><a class="btn btn-amber" href="${esc(B.mapsUrl)}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:${B.phoneTel}">Call ${esc(B.phone)}</a></div>
+      <p class="small">We take ${esc(B.payment.charAt(0).toLowerCase() + B.payment.slice(1))}.</p>
+      <div class="actions"><a class="btn btn-amber" href="${esc(B.mapsUrl)}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:${B.phoneTel}">Call ${esc(B.phone)}</a><a class="btn btn-ghost" href="${esc(B.facebook)}" target="_blank" rel="noopener">Facebook</a></div>
     </div>
     ${mapBlock()}
   </div>
@@ -314,12 +317,16 @@ function galleryPage(all) {
   all.forEach((p) => { counts[p.folder] = (counts[p.folder] || 0) + 1; });
   const chips = [`<button class="chip on" data-filter="all">All (${all.length})</button>`]
     .concat(site.categories.filter((c) => counts[c.id]).map((c) => `<button class="chip" data-filter="${c.id}">${esc(c.name)} (${counts[c.id]})</button>`)).join('');
+  const forCounts = {};
+  all.forEach((p) => tagsFor(p).forEach((t) => { forCounts[t] = (forCounts[t] || 0) + 1; }));
+  const forChips = [`<button class="chip on" data-for="all">Everyone</button>`]
+    .concat(Object.entries(TAGS.types).filter(([k]) => forCounts[k]).map(([k, v]) => `<button class="chip" data-for="${k}">${esc(v)} (${forCounts[k]})</button>`)).join('');
   return layout({
     file: 'gallery.html',
     title: pg.title,
     description: pg.description,
     body: `
-<section class="page-head"><div class="wrap"><h1>${esc(pg.heading)}</h1><p>${esc(pg.intro)}</p><div class="chips" id="filters">${chips}</div></div></section>
+<section class="page-head"><div class="wrap"><h1>${esc(pg.heading)}</h1><p>${esc(pg.intro)}</p><div class="filter-row"><span class="filter-label">What</span><div class="chips" id="filters">${chips}</div></div><div class="filter-row"><span class="filter-label">Who it's for</span><div class="chips" id="forFilters">${forChips}</div></div></div></section>
 <section class="band"><div class="wrap"><div class="tiles tiles-gallery" id="grid" data-lightbox>${all.map(photoTile).join('')}</div>
 <p class="small center">More on our <a href="${esc(B.facebook)}" target="_blank" rel="noopener">Facebook page</a>.</p></div></section>
 ${ctaBand()}`,
@@ -377,6 +384,10 @@ function contactPage() {
   ${mapBlock('map-small')}
   <h3>Hours</h3>
   <p>${esc(B.hours)}</p>
+  <h3>Payment</h3>
+  <p>${esc(B.payment)}</p>
+  <h3>Follow our work</h3>
+  <p><a class="btn btn-ghost" href="${esc(B.facebook)}" target="_blank" rel="noopener">KRJ on Facebook</a></p>
 </aside>
 </div></section>`,
   });

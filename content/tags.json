@@ -1,0 +1,44 @@
+{
+  "_help": "Who-it's-for tags on the gallery page. 'folders' = the tags every photo in that photos/ folder gets. 'photos' = tags for one photo (replaces its folder's tags). New photos just get their folder's tags.",
+  "types": {
+    "trucks": "Trucks & oilfield",
+    "farm": "Farm & acreage",
+    "home": "Home & yard",
+    "business": "Business & community",
+    "industrial": "Shop & industrial"
+  },
+  "folders": {
+    "toolboxes": ["trucks"],
+    "slip-tanks": ["trucks", "farm"],
+    "stairs": ["industrial"],
+    "repairs": ["industrial"],
+    "firepits": ["home"],
+    "benches": ["business"],
+    "signs": ["business"],
+    "privacy-panels": ["home"],
+    "custom": ["industrial"]
+  },
+  "photos": {
+    "custom/misc-01.jpg": ["trucks"],
+    "custom/misc-02.jpg": ["home"],
+    "custom/misc-03.jpg": ["farm", "home"],
+    "custom/misc-04.jpg": ["business"],
+    "custom/misc-05.jpg": ["business"],
+    "custom/misc-07.jpg": ["trucks"],
+    "custom/misc-08.jpg": ["business"],
+    "custom/misc-09.jpg": ["trucks"],
+    "custom/misc-11.jpg": ["trucks", "industrial"],
+    "custom/misc-14.jpg": ["trucks"],
+    "signs/sign-01.jpg": ["home"],
+    "signs/sign-02.jpg": ["farm"],
+    "signs/sign-03.jpg": ["home"],
+    "signs/sign-06.jpg": ["home"],
+    "signs/sign-10.jpg": ["home"],
+    "signs/sign-11.jpg": ["home"],
+    "stairs/stairs-01.jpg": ["farm"],
+    "stairs/stairs-03.jpg": ["home"],
+    "stairs/stairs-04.jpg": ["home"],
+    "privacy-panels/panel-02.jpg": ["business"],
+    "privacy-panels/panel-05.jpg": ["business"]
+  }
+}

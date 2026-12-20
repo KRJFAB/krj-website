@@ -70,6 +70,9 @@ p { margin: 0 0 1em; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .chips a, .chip { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; font-size: .9rem; text-decoration: none; cursor: pointer; }
 .chips a:hover, .chip:hover, .chip.on { border-color: var(--amber); }
+.filter-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+.filter-row .chips { margin-top: 0; }
+.filter-label { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; min-width: 92px; }
 .chip.on { background: var(--amber); color: #111; font-weight: 700; }
 
 /* category cards */

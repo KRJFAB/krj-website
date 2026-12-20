@@ -11,6 +11,10 @@ Plain static pages, built by `build.js` from:
   - `photos/shop/`: the shop photo on the home page.
   - Newest photos (by the date the phone took them) show first, in the gallery and in "Recent jobs".
 
+## "Who it's for" tags (gallery)
+`content/tags.json`: each photos/ folder has default tags (trucks, farm, home, business, industrial),
+and single photos can be re-tagged by path. New photos get their folder's tags automatically.
+
 ## Adding photos (no tools needed)
 1. On github.com open this repo, then `photos`, then the folder (for example `firepits`).
 2. **Add file → Upload files**, drag the photos in (straight off the phone is fine, big is fine), **Commit changes**.

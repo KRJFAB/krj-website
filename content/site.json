@@ -20,7 +20,8 @@
     "facebook": "https://www.facebook.com/KRJCustomFab/",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+122+Mehler+Drive+Estevan+SK",
     "mapEmbed": "https://www.google.com/maps?q=KRJ+Custom+Fabricating,+122+Mehler+Drive,+Estevan,+SK&z=14&output=embed",
-    "postal": "S4A 2A5"
+    "postal": "S4A 2A5",
+    "payment": "Cash, credit and debit cards, EFT, e-transfer and cheque"
   },
   "home": {
     "title": "KRJ Custom Fabricating Ltd. | Metal Fabrication in Estevan, SK",
@@ -379,7 +380,7 @@
     ],
     [
       "Payment",
-      "A deposit may be required on custom work, with the balance on pickup or delivery."
+      "We take cash, credit and debit cards, EFT, e-transfer and cheque. A deposit may be required on custom work, with the balance on pickup or delivery."
     ]
   ],
   "capabilities": {

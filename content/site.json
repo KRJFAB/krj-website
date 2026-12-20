@@ -19,7 +19,8 @@
     "area": "Estevan and Southeast Saskatchewan",
     "facebook": "https://www.facebook.com/KRJCustomFab/",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+122+Mehler+Drive+Estevan+SK",
-    "mapEmbed": "https://www.google.com/maps?q=KRJ+Custom+Fabricating,+122+Mehler+Drive,+Estevan,+SK&output=embed"
+    "mapEmbed": "https://www.google.com/maps?q=KRJ+Custom+Fabricating,+122+Mehler+Drive,+Estevan,+SK&z=14&output=embed",
+    "postal": "S4A 2A5"
   },
   "home": {
     "title": "KRJ Custom Fabricating Ltd. | Metal Fabrication in Estevan, SK",

@@ -396,7 +396,7 @@ function schema() {
     logo: site.url + '/apple-touch-icon.png',
     telephone: B.phoneTel,
     email: B.email,
-    address: { '@type': 'PostalAddress', streetAddress: B.street, addressLocality: B.city, addressRegion: B.region, addressCountry: B.country },
+    address: { '@type': 'PostalAddress', streetAddress: B.street, addressLocality: B.city, addressRegion: B.region, postalCode: B.postal, addressCountry: B.country },
     areaServed: B.area,
     openingHours: B.hoursSchema,
     sameAs: [B.facebook],

@@ -225,7 +225,8 @@ ${capsBand()}
     <div>
       <h2>Find the shop</h2>
       <p class="lead">${esc(B.street)}, ${esc(B.city)}, ${esc(B.region)}<br>Open ${esc(B.hours)}</p>
-      <p class="small">We take ${esc(B.payment.charAt(0).toLowerCase() + B.payment.slice(1))}.</p>
+      <p>${esc(B.serviceNote)}</p>
+      <p class="small">We take ${esc(B.payment.charAt(0).toLowerCase() + B.payment.slice(1))}.<br>See what customers say on <a href="${esc(B.googleReviews)}" target="_blank" rel="noopener">Google</a> and <a href="${esc(B.facebookReviews)}" target="_blank" rel="noopener">Facebook</a>.</p>
       <div class="actions"><a class="btn btn-amber" href="${esc(B.mapsUrl)}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:${B.phoneTel}">Call ${esc(B.phone)}</a><a class="btn btn-ghost" href="${esc(B.facebook)}" target="_blank" rel="noopener">Facebook</a></div>
     </div>
     ${mapBlock()}
@@ -255,6 +256,20 @@ function capsBand() {
     </div>
   </div>
 </section>`;
+}
+
+function faqBand(dark = true) {
+  return `
+<section class="band${dark ? ' band-dark' : ''}" id="faq">
+  <div class="wrap">
+    <h2>Questions we get a lot</h2>
+    <div class="faq">${site.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
+  </div>
+</section>`;
+}
+
+function faqSchema() {
+  return { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: site.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 }
 
 function mapBlock(cls = '') {
@@ -292,13 +307,7 @@ function categoryPage(pageId, photos) {
   </div>
 </section>`;
   }).join('\n');
-  const faq = pageId === 'decorative' ? `
-<section class="band band-dark" id="faq">
-  <div class="wrap">
-    <h2>Build notes &amp; FAQ</h2>
-    <div class="faq">${site.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
-  </div>
-</section>` : '';
+  const faq = pageId === 'decorative' ? faqBand() : '';
   return layout({
     file: `${pageId}.html`,
     title: pg.title,
@@ -340,6 +349,7 @@ function contactPage() {
     file: 'contact.html',
     title: pg.title,
     description: pg.description,
+    extraHead: `<script type="application/ld+json">${JSON.stringify(faqSchema())}</script>`,
     body: `
 <section class="page-head"><div class="wrap"><h1>${esc(pg.heading)}</h1><p>${esc(pg.intro)}</p></div></section>
 <section class="band"><div class="wrap contact-in">
@@ -389,7 +399,8 @@ function contactPage() {
   <h3>Follow our work</h3>
   <p><a class="btn btn-ghost" href="${esc(B.facebook)}" target="_blank" rel="noopener">KRJ on Facebook</a></p>
 </aside>
-</div></section>`,
+</div></section>
+${faqBand()}`,
   });
 }
 
@@ -408,7 +419,7 @@ function schema() {
     telephone: B.phoneTel,
     email: B.email,
     address: { '@type': 'PostalAddress', streetAddress: B.street, addressLocality: B.city, addressRegion: B.region, postalCode: B.postal, addressCountry: B.country },
-    areaServed: B.area,
+    areaServed: `${B.city}, ${B.region}`,
     openingHours: B.hoursSchema,
     sameAs: [B.facebook],
   };

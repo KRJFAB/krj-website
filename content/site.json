@@ -16,12 +16,15 @@
     "hoursSchema": [
       "Mo-Fr 08:00-17:00"
     ],
-    "area": "Estevan and Southeast Saskatchewan",
+    "area": "Estevan, SK and anyone who can get to us",
     "facebook": "https://www.facebook.com/KRJCustomFab/",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+122+Mehler+Drive+Estevan+SK",
     "mapEmbed": "https://www.google.com/maps?q=KRJ+Custom+Fabricating,+122+Mehler+Drive,+Estevan,+SK&z=14&output=embed",
     "postal": "S4A 2A5",
-    "payment": "Cash, credit and debit cards, EFT, e-transfer and cheque"
+    "payment": "Cash, credit and debit cards, EFT, e-transfer and cheque",
+    "serviceNote": "Based in Estevan, SK. If you can get to us, we'll build it.",
+    "googleReviews": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+Estevan",
+    "facebookReviews": "https://www.facebook.com/KRJCustomFab/reviews"
   },
   "home": {
     "title": "KRJ Custom Fabricating Ltd. | Metal Fabrication in Estevan, SK",
@@ -359,24 +362,36 @@
   ],
   "faq": [
     [
+      "Where do you work?",
+      "We're based at 122 Mehler Drive in Estevan, SK. Anyone who can get to us is in our service area."
+    ],
+    [
+      "Do you do installs?",
+      "Yes. Local install and on-site repairs are available. Ask for a site visit if you need one."
+    ],
+    [
+      "Do you deliver?",
+      "Local delivery is available, or pick up at the shop."
+    ],
+    [
+      "Do you take small jobs and one-offs?",
+      "Yes. One bracket or a full production run, we're happy to quote it."
+    ],
+    [
+      "Can I bring my own material?",
+      "Yes, we can work with material you supply. Just tell us what it is when you ask for a quote."
+    ],
+    [
+      "What do you need for a quote?",
+      "Rough measurements, a sketch, a photo or a DXF. We confirm fit and design before cutting."
+    ],
+    [
       "Lead times",
       "Lead times vary by season and material. Ask for the current timeline when you request a quote."
     ],
     [
       "Materials & finishes",
-      "Steel, aluminum and stainless. Painted or raw."
-    ],
-    [
-      "Measurements & art files",
-      "Bring rough measurements, a sketch, a photo or a DXF. We confirm fit and design before cutting."
-    ],
-    [
-      "Install & delivery",
-      "Local delivery and install are available. Ask for a site visit if needed."
-    ],
-    [
-      "Paint & care",
-      "Painted finishes last longer outdoors. Raw steel will patina over time."
+      "Steel, aluminum and stainless. Painted or raw. Painted finishes last longer outdoors; raw steel will patina over time."
     ],
     [
       "Payment",

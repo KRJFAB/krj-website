@@ -92,7 +92,8 @@ p { margin: 0 0 1em; }
 .tile[hidden] { display: none; }
 
 /* product sections */
-.prod { padding: 56px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.prod { padding: 56px 0; border-bottom: 1px solid var(--line); }
+section[id] { scroll-margin-top: 70px; }
 .prod:nth-of-type(even) { background: var(--bg2); }
 .prod-in { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; }
 .prod-in > *, .contact-in > *, .split > * { min-width: 0; }
@@ -112,6 +113,15 @@ tr:last-child td { border-bottom: 0; }
 .map { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); aspect-ratio: 4 / 3; background: #1b2742; }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; }
 .map-small { aspect-ratio: 1; margin-top: 10px; }
+.caps { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 16px; }
+.caps-col { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 22px 18px; }
+.caps-col h3 { color: var(--amber2); text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; margin: 16px 0 6px; }
+.caps-list { margin: 0; }
+.caps-list div { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.caps-list div:last-child { border-bottom: 0; }
+.caps-list dt { font-weight: 700; }
+.caps-list dd { margin: 2px 0 0; color: var(--muted); font-size: .94rem; }
+@media (max-width: 960px) { .caps { grid-template-columns: 1fr; } }
 .faq { display: grid; gap: 10px; margin-top: 18px; }
 .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
 .faq summary { font-weight: 700; cursor: pointer; }

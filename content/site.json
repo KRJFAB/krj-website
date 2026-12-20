@@ -380,5 +380,45 @@
       "Payment",
       "A deposit may be required on custom work, with the balance on pickup or delivery."
     ]
-  ]
+  ],
+  "capabilities": {
+    "heading": "Shop & materials",
+    "equipment": [
+      [
+        "CNC press brake",
+        "10 ft × 1/4\""
+      ],
+      [
+        "CNC plasma table",
+        "Water table, cuts signs, art and parts from your DXF"
+      ],
+      [
+        "Shear",
+        "Straight, square cuts on sheet and plate"
+      ],
+      [
+        "Welding",
+        "TIG, MIG and stick on steel, aluminum and stainless"
+      ],
+      [
+        "Also",
+        "Bandsaw, ironworker, rollers, on-site install and repairs"
+      ]
+    ],
+    "materials": [
+      [
+        "Steel",
+        "Sheet and plate from 20 ga to 1\" (including AR450 wear plate), tread plate and grip tread, flat bar, angle, channel, beam, square and round tube, pipe and bar."
+      ],
+      [
+        "Aluminum",
+        "Sheet and plate from .032\", tread plate, expanded metal, painted sign blanks, flat bar, angle, channel, tube, pipe and bar."
+      ],
+      [
+        "Stainless",
+        "304 sheet (brushed #4 and mirror), bar and angle."
+      ]
+    ],
+    "note": "Don't see what you need? We can usually get it in, or work with material you supply."
+  }
 }

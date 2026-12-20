@@ -210,11 +210,13 @@ function homePage(photos, homePhotos, latest) {
     <div>
       <h2>Built tough. Built right. Built local.</h2>
       <p class="lead">${esc(site.home.about)}</p>
-      <ul class="ticks"><li>CNC plasma table</li><li>Press brake &amp; shear</li><li>TIG / MIG / stick welding</li><li>On-site install &amp; repairs</li></ul>
+      <a class="btn btn-ghost" href="#shop">What's in the shop</a>
     </div>
     ${photos.shop?.[0] ? `<div class="split-img">${img(photos.shop.find((p) => /about-shop-01/.test(p.name)) || photos.shop[0], { sizes: '(max-width: 700px) 100vw, 50vw', alt: 'Inside the KRJ shop' })}</div>` : ''}
   </div>
 </section>
+
+${capsBand()}
 
 <section class="band band-dark" id="find-us">
   <div class="wrap split">
@@ -228,6 +230,28 @@ function homePage(photos, homePhotos, latest) {
 </section>
 ${ctaBand()}`,
   });
+}
+
+function capsBand() {
+  const c = site.capabilities;
+  if (!c) return '';
+  return `
+<section class="band" id="shop">
+  <div class="wrap">
+    <h2>${esc(c.heading)}</h2>
+    <div class="caps">
+      <div class="caps-col">
+        <h3>Equipment</h3>
+        <dl class="caps-list">${c.equipment.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      </div>
+      <div class="caps-col">
+        <h3>Materials</h3>
+        <dl class="caps-list">${c.materials.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+        <p class="small">${esc(c.note)}</p>
+      </div>
+    </div>
+  </div>
+</section>`;
 }
 
 function mapBlock(cls = '') {

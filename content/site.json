@@ -13,10 +13,13 @@
     "region": "SK",
     "country": "CA",
     "hours": "Monday to Friday, 8 to 5",
-    "hoursSchema": ["Mo-Fr 08:00-17:00"],
+    "hoursSchema": [
+      "Mo-Fr 08:00-17:00"
+    ],
     "area": "Estevan and Southeast Saskatchewan",
     "facebook": "https://www.facebook.com/KRJCustomFab/",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+122+Mehler+Drive+Estevan+SK"
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KRJ+Custom+Fabricating+122+Mehler+Drive+Estevan+SK",
+    "mapEmbed": "https://www.google.com/maps?q=KRJ+Custom+Fabricating,+122+Mehler+Drive,+Estevan,+SK&output=embed"
   },
   "home": {
     "title": "KRJ Custom Fabricating Ltd. | Metal Fabrication in Estevan, SK",
@@ -58,13 +61,40 @@
       "name": "Toolboxes",
       "short": "Aluminum or steel • TIG/MIG welded • Weather-sealed",
       "intro": "Aluminum, steel, or even stainless. Custom sizes, TIG/MIG welded, weather-sealed, with gas struts and hardware options.",
-      "features": ["Custom dimensions & compartments", "TIG/MIG welded seams", "Weatherstripping & drip edges", "Gas struts & hardware", "Latches, locks, handles", "Paint or raw"],
+      "features": [
+        "Custom dimensions & compartments",
+        "TIG/MIG welded seams",
+        "Weatherstripping & drip edges",
+        "Gas struts & hardware",
+        "Latches, locks, handles",
+        "Paint or raw"
+      ],
       "table": {
-        "head": ["Model", "Material", "Approx. size", "Options"],
+        "head": [
+          "Model",
+          "Material",
+          "Approx. size",
+          "Options"
+        ],
         "rows": [
-          ["Chest toolbox", "0.080\" aluminum (or spec)", "58\" × 18\" × 18\"", "Trays, struts, latch"],
-          ["Crossmount toolbox", "0.080\" aluminum (or spec)", "70\" × 20\" × 18\"", "Dual lids, weather seal"],
-          ["Underbody", "Aluminum / steel", "By truck", "Hinge, aluminum door"]
+          [
+            "Chest toolbox",
+            "0.080\" aluminum (or spec)",
+            "58\" × 18\" × 18\"",
+            "Trays, struts, latch"
+          ],
+          [
+            "Crossmount toolbox",
+            "0.080\" aluminum (or spec)",
+            "70\" × 20\" × 18\"",
+            "Dual lids, weather seal"
+          ],
+          [
+            "Underbody",
+            "Aluminum / steel",
+            "By truck",
+            "Hinge, aluminum door"
+          ]
         ]
       }
     },
@@ -74,13 +104,40 @@
       "name": "Slip Tanks",
       "short": "Baffled • Vented • Pump optional",
       "intro": "Aluminum or steel, baffled, pump or gravity fed. Built to size for truck beds and service bodies. We also build 35 and 50 gallon slip tank & toolbox combo boxes.",
-      "features": ["Baffles & vents", "Pump mounts & locking caps", "Tie-downs & skid options", "Fuel-safe fittings", "Combo toolbox options", "Paint or raw"],
+      "features": [
+        "Baffles & vents",
+        "Pump mounts & locking caps",
+        "Tie-downs & skid options",
+        "Fuel-safe fittings",
+        "Combo toolbox options",
+        "Paint or raw"
+      ],
       "table": {
-        "head": ["Model", "Material", "Capacity", "Options"],
+        "head": [
+          "Model",
+          "Material",
+          "Capacity",
+          "Options"
+        ],
         "rows": [
-          ["Low-profile", "Aluminum / steel", "100–150 L", "Pump mount, tie-downs"],
-          ["Mid-deck", "Aluminum / steel", "200–300 L", "Repad, vent, gauge"],
-          ["Custom", "Aluminum / steel", "By spec", "Fittings as requested"]
+          [
+            "Low-profile",
+            "Aluminum / steel",
+            "100–150 L",
+            "Pump mount, tie-downs"
+          ],
+          [
+            "Mid-deck",
+            "Aluminum / steel",
+            "200–300 L",
+            "Repad, vent, gauge"
+          ],
+          [
+            "Custom",
+            "Aluminum / steel",
+            "By spec",
+            "Fittings as requested"
+          ]
         ]
       }
     },
@@ -90,13 +147,32 @@
       "name": "Stairs & Handrails",
       "short": "Checker tread • Guardrail • Painted",
       "intro": "Shop and site stairs, platforms and guardrails built to spec. We measure, design, fabricate and install.",
-      "features": ["Checker tread, grating or plate", "Guardrail / handrail to code", "Kick plates & toe boards", "Landings, platforms, catwalks", "Site measure & install", "Paint or raw"],
+      "features": [
+        "Checker tread, grating or plate",
+        "Guardrail / handrail to code",
+        "Kick plates & toe boards",
+        "Landings, platforms, catwalks",
+        "Site measure & install",
+        "Paint or raw"
+      ],
       "table": {
-        "head": ["Type", "Includes"],
+        "head": [
+          "Type",
+          "Includes"
+        ],
         "rows": [
-          ["Shop stairs", "Treads, stringers, handrail"],
-          ["Exterior stairs", "Checker tread, kick plates, rail"],
-          ["Platform / catwalk", "Decking, posts, guardrail"]
+          [
+            "Shop stairs",
+            "Treads, stringers, handrail"
+          ],
+          [
+            "Exterior stairs",
+            "Checker tread, kick plates, rail"
+          ],
+          [
+            "Platform / catwalk",
+            "Decking, posts, guardrail"
+          ]
         ]
       }
     },
@@ -106,7 +182,12 @@
       "name": "Repairs & Mods",
       "short": "Repairs • Brackets • Modifications",
       "intro": "Bring the part or send photos and we'll repair, reinforce or adapt it.",
-      "features": ["Structural repairs", "Part modifications", "Brackets, gussets, mounts", "Weld repairs in the shop"]
+      "features": [
+        "Structural repairs",
+        "Part modifications",
+        "Brackets, gussets, mounts",
+        "Weld repairs in the shop"
+      ]
     },
     {
       "id": "firepits",
@@ -114,13 +195,38 @@
       "name": "Firepits",
       "short": "10 ga steel • Custom art • Flat-pack or welded",
       "intro": "10 ga steel with your design cut into the sides. Raw steel finish, flat-pack or fully welded.",
-      "features": ["Custom patterns (monograms, wildlife, lake themes)", "Flat-pack for storage or fully welded", "Grill lid option (square or round)", "Lift handles and poker"],
+      "features": [
+        "Custom patterns (monograms, wildlife, lake themes)",
+        "Flat-pack for storage or fully welded",
+        "Grill lid option (square or round)",
+        "Lift handles and poker"
+      ],
       "table": {
-        "head": ["Model", "Material", "Size", "Options"],
+        "head": [
+          "Model",
+          "Material",
+          "Size",
+          "Options"
+        ],
         "rows": [
-          ["Square 24\"", "10 ga steel", "24\" × 24\" × 16\"", "Art side panels, grill lid"],
-          ["Round 26\"", "10 ga steel", "Ø26\" × 16\"", "Lift handles, bottom & legs"],
-          ["Custom", "Steel / stainless", "By request", "Custom art"]
+          [
+            "Square 24\"",
+            "10 ga steel",
+            "24\" × 24\" × 16\"",
+            "Art side panels, grill lid"
+          ],
+          [
+            "Round 26\"",
+            "10 ga steel",
+            "Ø26\" × 16\"",
+            "Lift handles, bottom & legs"
+          ],
+          [
+            "Custom",
+            "Steel / stainless",
+            "By request",
+            "Custom art"
+          ]
         ]
       }
     },
@@ -130,13 +236,38 @@
       "name": "Benches",
       "short": "Park & memorial benches • Paint or raw",
       "intro": "Park-style and memorial benches with your name, logo or message cut in.",
-      "features": ["Painted or raw", "Slatted or sheet designs", "Memorial options", "Anchoring options"],
+      "features": [
+        "Painted or raw",
+        "Slatted or sheet designs",
+        "Memorial options",
+        "Anchoring options"
+      ],
       "table": {
-        "head": ["Model", "Material", "Length", "Options"],
+        "head": [
+          "Model",
+          "Material",
+          "Length",
+          "Options"
+        ],
         "rows": [
-          ["Standard 48\"", "Steel / aluminum", "48\"", "Arm rests"],
-          ["Standard 60\"", "Steel / aluminum", "60\"", "Arm rests"],
-          ["Custom", "Steel / aluminum / wood slats", "By request", "Custom art"]
+          [
+            "Standard 48\"",
+            "Steel / aluminum",
+            "48\"",
+            "Arm rests"
+          ],
+          [
+            "Standard 60\"",
+            "Steel / aluminum",
+            "60\"",
+            "Arm rests"
+          ],
+          [
+            "Custom",
+            "Steel / aluminum / wood slats",
+            "By request",
+            "Custom art"
+          ]
         ]
       }
     },
@@ -146,13 +277,38 @@
       "name": "Signs",
       "short": "CNC plasma cut • Steel or aluminum",
       "intro": "Address signs, business logos, acreage and farm signs, with backlit options on standoffs.",
-      "features": ["CNC-cut lettering and art", "Multi-layer designs", "Paint or raw", "LED-ready with standoffs"],
+      "features": [
+        "CNC-cut lettering and art",
+        "Multi-layer designs",
+        "Paint or raw",
+        "LED-ready with standoffs"
+      ],
       "table": {
-        "head": ["Model", "Material", "Size", "Options"],
+        "head": [
+          "Model",
+          "Material",
+          "Size",
+          "Options"
+        ],
         "rows": [
-          ["Small", "Steel / aluminum", "24\"", "Mounting holes"],
-          ["Acreage", "Steel / aluminum", "48\"", "Standoffs"],
-          ["Large", "Steel / aluminum / stainless", "Up to 96\"", "LED-ready"]
+          [
+            "Small",
+            "Steel / aluminum",
+            "24\"",
+            "Mounting holes"
+          ],
+          [
+            "Acreage",
+            "Steel / aluminum",
+            "48\"",
+            "Standoffs"
+          ],
+          [
+            "Large",
+            "Steel / aluminum / stainless",
+            "Up to 96\"",
+            "LED-ready"
+          ]
         ]
       }
     },
@@ -162,12 +318,32 @@
       "name": "Privacy Panels",
       "short": "Decorative screens • Paint or raw",
       "intro": "Decorative screens for decks, yards and storefronts in painted steel or aluminum.",
-      "features": ["Custom patterns and sizes", "Posts, standoffs and frames", "Paint colours", "Mounting hardware options"],
+      "features": [
+        "Custom patterns and sizes",
+        "Posts, standoffs and frames",
+        "Paint colours",
+        "Mounting hardware options"
+      ],
       "table": {
-        "head": ["Model", "Material", "Size", "Options"],
+        "head": [
+          "Model",
+          "Material",
+          "Size",
+          "Options"
+        ],
         "rows": [
-          ["Deck screen", "Steel / aluminum", "24\" × 96\"", "Standoffs / posts"],
-          ["Custom", "Steel / aluminum / stainless", "By request", "Mounting as requested"]
+          [
+            "Deck screen",
+            "Steel / aluminum",
+            "24\" × 96\"",
+            "Standoffs / posts"
+          ],
+          [
+            "Custom",
+            "Steel / aluminum / stainless",
+            "By request",
+            "Mounting as requested"
+          ]
         ]
       }
     },
@@ -180,11 +356,29 @@
     }
   ],
   "faq": [
-    ["Lead times", "Lead times vary by season and material. Ask for the current timeline when you request a quote."],
-    ["Materials & finishes", "Steel, aluminum and stainless. Painted or raw."],
-    ["Measurements & art files", "Bring rough measurements, a sketch, a photo or a DXF. We confirm fit and design before cutting."],
-    ["Install & delivery", "Local delivery and install are available. Ask for a site visit if needed."],
-    ["Paint & care", "Painted finishes last longer outdoors. Raw steel will patina over time."],
-    ["Payment", "A deposit may be required on custom work, with the balance on pickup or delivery."]
+    [
+      "Lead times",
+      "Lead times vary by season and material. Ask for the current timeline when you request a quote."
+    ],
+    [
+      "Materials & finishes",
+      "Steel, aluminum and stainless. Painted or raw."
+    ],
+    [
+      "Measurements & art files",
+      "Bring rough measurements, a sketch, a photo or a DXF. We confirm fit and design before cutting."
+    ],
+    [
+      "Install & delivery",
+      "Local delivery and install are available. Ask for a site visit if needed."
+    ],
+    [
+      "Paint & care",
+      "Painted finishes last longer outdoors. Raw steel will patina over time."
+    ],
+    [
+      "Payment",
+      "A deposit may be required on custom work, with the balance on pickup or delivery."
+    ]
   ]
 }

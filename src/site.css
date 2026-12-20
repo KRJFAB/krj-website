@@ -109,6 +109,9 @@ tr:last-child td { border-bottom: 0; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
 .split-img img { border-radius: var(--radius); width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 
+.map { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); aspect-ratio: 4 / 3; background: #1b2742; }
+.map iframe { width: 100%; height: 100%; border: 0; display: block; }
+.map-small { aspect-ratio: 1; margin-top: 10px; }
 .faq { display: grid; gap: 10px; margin-top: 18px; }
 .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
 .faq summary { font-weight: 700; cursor: pointer; }

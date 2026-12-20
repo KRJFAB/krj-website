@@ -215,8 +215,23 @@ function homePage(photos, homePhotos, latest) {
     ${photos.shop?.[0] ? `<div class="split-img">${img(photos.shop.find((p) => /about-shop-01/.test(p.name)) || photos.shop[0], { sizes: '(max-width: 700px) 100vw, 50vw', alt: 'Inside the KRJ shop' })}</div>` : ''}
   </div>
 </section>
+
+<section class="band band-dark" id="find-us">
+  <div class="wrap split">
+    <div>
+      <h2>Find the shop</h2>
+      <p class="lead">${esc(B.street)}, ${esc(B.city)}, ${esc(B.region)}<br>Open ${esc(B.hours)}</p>
+      <div class="actions"><a class="btn btn-amber" href="${esc(B.mapsUrl)}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:${B.phoneTel}">Call ${esc(B.phone)}</a></div>
+    </div>
+    ${mapBlock()}
+  </div>
+</section>
 ${ctaBand()}`,
   });
+}
+
+function mapBlock(cls = '') {
+  return `<div class="map ${cls}"><iframe src="${esc(B.mapEmbed)}" title="Map to ${esc(B.name)}, ${esc(B.street)}, ${esc(B.city)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>`;
 }
 
 function ctaBand() {
@@ -335,6 +350,7 @@ function contactPage() {
   <p><a href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>
   <h3>Shop</h3>
   <p>${esc(B.street)}<br>${esc(B.city)}, ${esc(B.region)}<br><a href="${esc(B.mapsUrl)}" target="_blank" rel="noopener">Get directions</a></p>
+  ${mapBlock('map-small')}
   <h3>Hours</h3>
   <p>${esc(B.hours)}</p>
 </aside>
